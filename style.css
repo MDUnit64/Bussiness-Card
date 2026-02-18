@@ -1,0 +1,21 @@
+.body{
+    margin:20px;
+    font-family: Arial, Geneva, Tahoma  sans-serif;
+}
+
+.pass-img{
+    width: 150px;
+    
+}
+.card{
+  margin: 0 auto;
+   padding: 20px;
+   display: flex;
+   justify-content: space-around;
+   width: 400px;
+   text-align: center;
+   color: #2b2839;
+   background-color: #8fc0a9;
+   border-bottom: 5px solid #4a7c59;
+   border-radius: 10px;
+}
